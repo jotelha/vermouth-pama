@@ -1,0 +1,17 @@
+
+
+;;; MMA Methyl methacrylate
+[ moleculetype ]
+MMA 1
+
+; G. Campos-Villalobos, F. R. Siperstein, and A. Patti, “Transferable coarse-grained MARTINI model for methacrylate-based copolymers,” Mol. Syst. Des. Eng., vol. 4, no. 1, pp. 186–198, Feb. 2019, doi: 10.1039/C8ME00064F.
+; and https://github.com/Martini-Force-Field-Initiative/M3-Bible/tree/main
+[ atoms ]
+; id type resnr residue atom cgnr charge
+ 1   SC1  1     MMA     MB   1     0
+ 2   Na   1     MMA     ME   1     0
+
+[ bonds ]
+; atom1, atom2, func. type, b0 (nm), kb (kJ mol^-1 nm^02)
+MB ME 1 0.282 17000
+

@@ -1,0 +1,31 @@
+[ molecule ]
+MMA
+
+[ from ]
+charmm
+
+[ to ]
+martini3001
+
+[ martini ]
+MB ME 
+
+[ mapping ]
+charmm
+
+[ atoms ]
+1	H8	ME
+2	C5	ME
+3	H6	ME
+4	H7	ME
+5	O2	ME
+6	C4	ME
+7	O1	ME
+8	C2	MB
+9	C1	MB
+10	H1	MB
+11	H2	MB
+12	C3	MB
+13	H3	MB
+14	H4	MB
+15	H5	MB
