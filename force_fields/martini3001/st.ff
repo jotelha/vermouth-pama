@@ -1,0 +1,86 @@
+; GENERATED WITH Auto_Martini M3FF for ST
+; Developed by: Kiran Kanekal, Tristan Bereau, and Andrew Abi-Mansour
+; updated to Martini 3 force field by Magdalena Szczuka
+; supervised by Matthieu Chavent, Pierre Poulain and Paulo C. T. Souza 
+; SMILES code : [H]C([H])=C(C(=O)OC([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[H])C([H])([H])[H]
+
+
+[moleculetype]
+; molname       nrexcl
+  ST            2
+
+[atoms]
+; id      type   resnr residue atom    cgnr    charge  mass ;  smiles    ; atom_num
+   1       SC4     1   ST      C01       1        0    54   ;   C=CC     ; atoms: C0, C1, C2,          
+   2       TN5a    1   ST      N01       2        0    36   ;   C=O      ; atoms: C3, O4,          
+   3       TP2a    1   ST      P01       3        0    36   ;   CO       ; atoms: O5, C6,          
+   4       TC3     1   ST      C02       4        0    36   ;   CC       ; atoms: C7, C8,          
+   5       TC3     1   ST      C03       5        0    36   ;   CC       ; atoms: C9, C10,          
+   6       SC3     1   ST      C04       6        0    54   ;   CCC      ; atoms: C11, C12, C13,          
+   7       TC3     1   ST      C05       7        0    36   ;   CC       ; atoms: C14, C15,          
+   8       TC3     1   ST      C06       8        0    36   ;   CC       ; atoms: C16, C17,          
+   9       TC3     1   ST      C07       9        0    36   ;   CC       ; atoms: C18, C19,          
+   10      TC3     1   ST      C08       10       0    36   ;   CC       ; atoms: C20, C21,          
+   11      TC3     1   ST      C09       11       0    36   ;   CC       ; atoms: C22, C23,          
+
+
+[bonds]
+;  i   j     funct   length   force.c.
+   1   2     1       0.26       5000.00
+   2   3     1       0.24       25000.00
+   3   4     1       0.25       25000.00
+   4   5     1       0.29       25000.00
+   5   6     1       0.33       10000.00
+   6   7     1       0.26       5000.00
+   7   8     1       0.26       25000.00
+   8   9     1       0.29       25000.00
+   9   10    1       0.25       25000.00
+   10  11    1       0.27       25000.00
+
+[angles]
+;  i  j  k    funct  angle  force.c.
+   1  2  3       1    120.9   45.0
+   1  2  4       1    135.6   45.0
+   1  2  5       1    137.1   45.0
+   1  2  6       1    163.6   45.0
+   1  2  7       1    167.1   45.0
+   1  2  8       1    166.0   45.0
+   1  2  9       1    171.6   45.0
+   1  2 10       1    174.7   45.0
+   1  2 11       1    176.9   45.0
+   1  3  4       1    117.3  100.0
+   1  4  5       1    140.3  100.0
+   1  5  6       1    107.0  100.0
+   1  6  7       1    170.7  100.0
+   1  7  8       1    156.4  100.0
+   1  8  9       1    90.0   100.0
+   1  9 10       1    162.4  100.0
+   1 10 11       1    149.8  100.0
+   2  3  5       1    142.2  100.0
+   2  3  6       1    116.9   50.0
+   2  3  7       1    119.1  100.0
+   2  3  8       1    125.4  100.0
+   2  3  9       1    115.7  100.0
+   2  3 10       1    115.6  100.0
+   2  3 11       1    116.9  100.0
+   3  4  6       1    115.9   50.0
+   3  4  7       1    119.7  100.0
+   3  4  8       1    116.9  100.0
+   3  4  9       1    107.2  100.0
+   3  4 10       1    112.6  100.0
+   3  4 11       1    119.4  100.0
+   4  5  7       1    109.0  100.0
+   4  5  8       1    123.6  100.0
+   4  5  9       1    111.8  100.0
+   4  5 10       1    114.9  100.0
+   4  5 11       1    118.2  100.0
+   5  6  8       1    124.9   30.0
+   5  6  9       1    142.4   30.0
+   5  6 10       1    144.7   30.0
+   5  6 11       1    142.7   30.0
+   6  7  9       1    133.7  100.0
+   6  7 10       1    152.3  100.0
+   6  7 11       1    166.9  100.0
+   7  8 10       1    122.0  100.0
+   7  8 11       1    135.5  100.0
+   8  9 11       1    86.4   100.0
