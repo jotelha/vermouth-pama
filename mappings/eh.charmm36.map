@@ -1,8 +1,17 @@
+[ molecule ]
+EH
+
+[ from ]
+charmm
+
 [ to ]
-martini
+martini3001
 
 [ martini ]
 C01 N01 P01 C02 C03 C04 
+
+[ mapping ]
+charmm
 
 [ atoms ]
 1	H22	C01
@@ -16,9 +25,9 @@ C01 N01 P01 C02 C03 C04
 9	C9	N01
 10	O2	N01
 11	O1	P01
-12	C8	P01	C02
-13	H16	P01	C02
-14	H17	P01	C02
+12	C8	P01
+13	H16	P01
+14	H17	P01
 15	C5	C02
 16	H10	C02
 17	C6	C02

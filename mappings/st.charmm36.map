@@ -1,8 +1,17 @@
+[ molecule ]
+ST
+
+[ from ]
+charmm
+
 [ to ]
-martini
+martini3001
 
 [ martini ]
 C01 N01 P01 C02 C03 C04 C05 C06 C07 C08 C09 
+
+[ mapping ]
+charmm
 
 [ atoms ]
 1	H42	C01

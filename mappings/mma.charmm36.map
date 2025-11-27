@@ -1,8 +1,17 @@
+[ molecule ]
+MMA
+
+[ from ]
+charmm
+
 [ to ]
-martini
+martini3001
 
 [ martini ]
 C01 201 
+
+[ mapping ]
+charmm
 
 [ atoms ]
 1	H8	201
