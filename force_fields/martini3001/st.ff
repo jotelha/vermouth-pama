@@ -25,62 +25,118 @@
 
 
 [bonds]
-;  i   j     funct   length   force.c.
-   1   2     1       0.26       5000.00
-   2   3     1       0.24       25000.00
-   3   4     1       0.25       25000.00
-   4   5     1       0.29       25000.00
-   5   6     1       0.33       10000.00
-   6   7     1       0.26       5000.00
-   7   8     1       0.26       25000.00
-   8   9     1       0.29       25000.00
-   9   10    1       0.25       25000.00
-   10  11    1       0.27       25000.00
-
+; i j  funct    length   force.c.
+;  2 3   1      0.229     21060.58 ; rmsd:     0.78
+;  3 4   1      0.235     28637.51 ; rmsd:     1.79
+  4 5   1      0.257     11059.20 ; rmsd:     1.53
+  5 6   1      0.301      6414.32 ; rmsd:     1.59
+  6 7   1      0.301      6283.59 ; rmsd:     1.57
+  7 8   1      0.256     10548.21 ; rmsd:     1.63
+  8 9   1      0.256     10737.79 ; rmsd:     1.56
+  9 10  1      0.255     11015.39 ; rmsd:     1.38
+ 10 11  1      0.269     15344.00 ; rmsd:     1.77
+[constraints]
+; i j  funct    length  
+  1 2   1      0.259     57303.83 ; rmsd:     0.85
+  2 3   1      0.229     21060.58 ; rmsd:     0.78
+  3 4   1      0.235     28637.51 ; rmsd:     1.79
+; 10 11  1      0.269     15344.00 ; rmsd:     1.77
 [angles]
-;  i  j  k    funct  angle  force.c.
-   1  2  3       1    120.9   45.0
-   1  2  4       1    135.6   45.0
-   1  2  5       1    137.1   45.0
-   1  2  6       1    163.6   45.0
-   1  2  7       1    167.1   45.0
-   1  2  8       1    166.0   45.0
-   1  2  9       1    171.6   45.0
-   1  2 10       1    174.7   45.0
-   1  2 11       1    176.9   45.0
-   1  3  4       1    117.3  100.0
-   1  4  5       1    140.3  100.0
-   1  5  6       1    107.0  100.0
-   1  6  7       1    170.7  100.0
-   1  7  8       1    156.4  100.0
-   1  8  9       1    90.0   100.0
-   1  9 10       1    162.4  100.0
-   1 10 11       1    149.8  100.0
-   2  3  5       1    142.2  100.0
-   2  3  6       1    116.9   50.0
-   2  3  7       1    119.1  100.0
-   2  3  8       1    125.4  100.0
-   2  3  9       1    115.7  100.0
-   2  3 10       1    115.6  100.0
-   2  3 11       1    116.9  100.0
-   3  4  6       1    115.9   50.0
-   3  4  7       1    119.7  100.0
-   3  4  8       1    116.9  100.0
-   3  4  9       1    107.2  100.0
-   3  4 10       1    112.6  100.0
-   3  4 11       1    119.4  100.0
-   4  5  7       1    109.0  100.0
-   4  5  8       1    123.6  100.0
-   4  5  9       1    111.8  100.0
-   4  5 10       1    114.9  100.0
-   4  5 11       1    118.2  100.0
-   5  6  8       1    124.9   30.0
-   5  6  9       1    142.4   30.0
-   5  6 10       1    144.7   30.0
-   5  6 11       1    142.7   30.0
-   6  7  9       1    133.7  100.0
-   6  7 10       1    152.3  100.0
-   6  7 11       1    166.9  100.0
-   7  8 10       1    122.0  100.0
-   7  8 11       1    135.5  100.0
-   8  9 11       1    86.4   100.0
+; i     j       k       funct   angle   force_constant
+  1     2       3          1     116.78    259.37 ; rmsd:     1.13
+  1     2       4          1     117.32     72.41 ; rmsd:     1.21
+  1     2       5          1     117.17     24.21 ; rmsd:     1.84
+  1     2       6          1     111.44     12.37 ; rmsd:     1.71
+  1     2       7          1     106.18      9.11 ; rmsd:     1.63
+  1     2       8          1     101.27      7.42 ; rmsd:     1.39
+  1     2       9          1     96.88      6.03 ; rmsd:     1.08
+  1     2       10         1     95.98      5.52 ; rmsd:     0.93
+  1     2       11         1     95.28      5.21 ; rmsd:     0.98
+  1     3       4          1     115.31     62.06 ; rmsd:     1.17
+  1     4       5          1     113.07     14.66 ; rmsd:     1.70
+  1     5       6          1     118.29     10.94 ; rmsd:     1.60
+  1     6       7          1     118.62     10.17 ; rmsd:     1.14
+  1     7       8          1     115.35      8.09 ; rmsd:     1.13
+  1     8       9          1     113.16      7.31 ; rmsd:     1.25
+  1     9       10         1     112.62      6.62 ; rmsd:     1.00
+  1     10      11         1     114.12      6.35 ; rmsd:     0.74
+  2     3       5          1     120.81     15.79 ; rmsd:     1.48
+  2     3       6          1     113.47      9.92 ; rmsd:     1.31
+  2     3       7          1     108.11      7.92 ; rmsd:     1.24
+  2     3       8          1     104.24      6.83 ; rmsd:     1.29
+  2     3       9          1     100.45      5.71 ; rmsd:     1.10
+  2     3       10         1     98.91      5.28 ; rmsd:     1.06
+  2     3       11         1     97.82      4.95 ; rmsd:     1.00
+  3     4       6          1     129.40     13.88 ; rmsd:     1.74
+  3     4       7          1     120.86     10.70 ; rmsd:     1.19
+  3     4       8          1     114.80      8.86 ; rmsd:     1.04
+  3     4       9          1     110.64      7.71 ; rmsd:     0.99
+  3     4       10         1     107.92      6.61 ; rmsd:     0.92
+  3     4       11         1     105.12      6.00 ; rmsd:     0.95
+  4     5       7          1     130.91     14.78 ; rmsd:     1.29
+  4     5       8          1     125.46     11.73 ; rmsd:     1.07
+  4     5       9          1     119.63      9.90 ; rmsd:     1.26
+  4     5       10         1     116.84      8.12 ; rmsd:     0.97
+  4     5       11         1     112.09      7.48 ; rmsd:     1.20
+  5     6       8          1     132.11     19.67 ; rmsd:     1.17
+  5     6       9          1     126.20     14.52 ; rmsd:     1.45
+  5     6       10         1     122.42     11.20 ; rmsd:     1.33
+  5     6       11         1     117.85      9.40 ; rmsd:     1.35
+  6     7       9          1     134.29     15.62 ; rmsd:     1.33
+  6     7       10         1     129.13     13.54 ; rmsd:     1.29
+  6     7       11         1     125.54     10.55 ; rmsd:     1.00
+  7     8       10         1     136.11     16.91 ; rmsd:     1.35
+  7     8       11         1     129.55     13.82 ; rmsd:     1.12
+  8     9       11         1     138.09     16.35 ; rmsd:     1.11
+;;  1     2       3          2     115.72    337.20 ; Harmonic-Cos (Gromos96) potential rmsd:     1.29
+;;  1     2       4          2     113.71    106.40 ; Harmonic-Cos (Gromos96) potential rmsd:     1.17
+;;  1     2       5          2     108.63     39.50 ; Harmonic-Cos (Gromos96) potential rmsd:     2.21
+;;  1     2       6          2     103.68     19.08 ; Harmonic-Cos (Gromos96) potential rmsd:     1.98
+;;  1     2       7          2     100.61     14.39 ; Harmonic-Cos (Gromos96) potential rmsd:     2.17
+;;  1     2       8          2     98.03     12.27 ; Harmonic-Cos (Gromos96) potential rmsd:     2.07
+;;  1     2       9          2     95.19     10.16 ; Harmonic-Cos (Gromos96) potential rmsd:     1.59
+;;  1     2       10         2     94.58      9.34 ; Harmonic-Cos (Gromos96) potential rmsd:     1.39
+;;  1     2       11         2     94.12      8.71 ; Harmonic-Cos (Gromos96) potential rmsd:     1.44
+;;  1     3       4          2     111.78     83.35 ; Harmonic-Cos (Gromos96) potential rmsd:     1.48
+;;  1     4       5          2     105.00     21.97 ; Harmonic-Cos (Gromos96) potential rmsd:     2.31
+;;  1     5       6          2     109.47     16.75 ; Harmonic-Cos (Gromos96) potential rmsd:     1.96
+;;  1     6       7          2     109.97     16.03 ; Harmonic-Cos (Gromos96) potential rmsd:     1.57
+;;  1     7       8          2     108.27     13.49 ; Harmonic-Cos (Gromos96) potential rmsd:     1.80
+;;  1     8       9          2     107.05     12.37 ; Harmonic-Cos (Gromos96) potential rmsd:     1.92
+;;  1     9       10         2     106.61     11.46 ; Harmonic-Cos (Gromos96) potential rmsd:     1.52
+;;  1     10      11         2     107.53     11.11 ; Harmonic-Cos (Gromos96) potential rmsd:     1.20
+;;  2     3       5          2     111.39     25.13 ; Harmonic-Cos (Gromos96) potential rmsd:     1.55
+;;  2     3       6          2     105.64     15.22 ; Harmonic-Cos (Gromos96) potential rmsd:     1.62
+;;  2     3       7          2     102.48     12.75 ; Harmonic-Cos (Gromos96) potential rmsd:     1.81
+;;  2     3       8          2     100.58     11.42 ; Harmonic-Cos (Gromos96) potential rmsd:     1.97
+;;  2     3       9          2     97.90      9.58 ; Harmonic-Cos (Gromos96) potential rmsd:     1.59
+;;  2     3       10         2     96.83      8.82 ; Harmonic-Cos (Gromos96) potential rmsd:     1.52
+;;  2     3       11         2     96.01      8.26 ; Harmonic-Cos (Gromos96) potential rmsd:     1.43
+;;  3     4       6          2     119.09     22.08 ; Harmonic-Cos (Gromos96) potential rmsd:     1.66
+;;  3     4       7          2     111.97     16.49 ; Harmonic-Cos (Gromos96) potential rmsd:     1.51
+;;  3     4       8          2     107.57     14.26 ; Harmonic-Cos (Gromos96) potential rmsd:     1.57
+;;  3     4       9          2     105.09     13.32 ; Harmonic-Cos (Gromos96) potential rmsd:     1.68
+;;  3     4       10         2     103.27     11.34 ; Harmonic-Cos (Gromos96) potential rmsd:     1.50
+;;  3     4       11         2     101.33     10.23 ; Harmonic-Cos (Gromos96) potential rmsd:     1.45
+;;  4     5       7          2     120.65     23.30 ; Harmonic-Cos (Gromos96) potential rmsd:     1.49
+;;  4     5       8          2     115.75     17.99 ; Harmonic-Cos (Gromos96) potential rmsd:     1.38
+;;  4     5       9          2     111.21     15.76 ; Harmonic-Cos (Gromos96) potential rmsd:     1.77
+;;  4     5       10         2     109.40     13.72 ; Harmonic-Cos (Gromos96) potential rmsd:     1.69
+;;  4     5       11         2     106.28     12.79 ; Harmonic-Cos (Gromos96) potential rmsd:     1.90
+;;  5     6       8          2     121.78     31.31 ; Harmonic-Cos (Gromos96) potential rmsd:     1.50
+;;  5     6       9          2     116.28     22.31 ; Harmonic-Cos (Gromos96) potential rmsd:     1.80
+;;  5     6       10         2     113.16     17.34 ; Harmonic-Cos (Gromos96) potential rmsd:     1.73
+;;  5     6       11         2     109.68     14.71 ; Harmonic-Cos (Gromos96) potential rmsd:     1.81
+;;  6     7       9          2     123.91     25.47 ; Harmonic-Cos (Gromos96) potential rmsd:     1.44
+;;  6     7       10         2     118.99     20.89 ; Harmonic-Cos (Gromos96) potential rmsd:     1.52
+;;  6     7       11         2     115.83     16.28 ; Harmonic-Cos (Gromos96) potential rmsd:     1.33
+;;  7     8       10         2     125.51     27.78 ; Harmonic-Cos (Gromos96) potential rmsd:     1.18
+;;  7     8       11         2     119.54     21.28 ; Harmonic-Cos (Gromos96) potential rmsd:     1.36
+;;  8     9       11         2     127.65     26.65 ; Harmonic-Cos (Gromos96) potential rmsd:     1.06
+[angles]
+; i     j       k       funct   angle   force_constant
+; ReB
+[dihedrals]
+; i     j       k    l       funct   phase       kd    pn
+;Improper 
+; i     j       k    l       funct   angle       kd    
