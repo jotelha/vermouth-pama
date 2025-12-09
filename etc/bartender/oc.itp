@@ -1,0 +1,60 @@
+; Topology by Bartender - www.github.com/Martini-Force-Field-Initiative/Bartender
+; Please cite the Bartender reference: 10.a26434/chemrxiv-2024-62kh1
+;
+; And the reference/s for the GFN methods you use: https://xtb-docs.readthedocs.io/en/latest/xtbrelatedrefs.html#methods
+;
+; Bartender called as:
+; bartender -solvent toluene OC_with_hydrogens.pdb OC_bartender.inp
+;
+[bonds]
+; i j  funct    length   force.c.
+  2 3   1      0.231     19559.10 ; rmsd:     0.71
+;  3 4   1      0.236     29555.06 ; rmsd:     1.76
+  4 5   1      0.304      6153.31 ; rmsd:     1.89
+  5 6   1      0.319      7897.30 ; rmsd:     1.93
+[constraints]
+; i j  funct    length  
+  1 2   1      0.261     53894.99 ; rmsd:     0.87
+;  2 3   1      0.231     19559.10 ; rmsd:     0.71
+  3 4   1      0.236     29555.06 ; rmsd:     1.76
+[angles]
+; i     j       k       funct   angle   force_constant
+  1     2       3          1     116.90    256.23 ; rmsd:     1.30
+  1     2       4          1     118.51     74.11 ; rmsd:     1.31
+  1     2       5          1     117.00     19.84 ; rmsd:     1.84
+  1     2       6          1     110.75     11.51 ; rmsd:     1.87
+  1     3       4          1     115.39     58.16 ; rmsd:     1.15
+  1     4       5          1     115.74     13.48 ; rmsd:     1.63
+  1     5       6          1     123.06     10.86 ; rmsd:     1.42
+  2     3       4          1     125.09     24.36 ; rmsd:     1.85
+  2     3       5          1     118.43     14.25 ; rmsd:     1.49
+  2     3       6          1     111.44     10.27 ; rmsd:     1.44
+  2     4       5          1     126.39     13.10 ; rmsd:     1.53
+  2     5       6          1     128.82     13.95 ; rmsd:     0.92
+  3     4       5          1     131.67     40.16 ; rmsd:     1.54
+  3     4       6          1     128.44     13.37 ; rmsd:     1.24
+  3     5       6          1     134.50     20.29 ; rmsd:     0.90
+  4     5       6          1     136.99     28.81 ; rmsd:     1.01
+;;  1     2       3          2     115.75    333.05 ; Harmonic-Cos (Gromos96) potential rmsd:     1.49
+;;  1     2       4          2     114.58    108.77 ; Harmonic-Cos (Gromos96) potential rmsd:     1.25
+;;  1     2       5          2     108.31     31.95 ; Harmonic-Cos (Gromos96) potential rmsd:     2.11
+;;  1     2       6          2     103.39     17.62 ; Harmonic-Cos (Gromos96) potential rmsd:     2.26
+;;  1     3       4          2     111.23     79.72 ; Harmonic-Cos (Gromos96) potential rmsd:     1.71
+;;  1     4       5          2     107.18     20.38 ; Harmonic-Cos (Gromos96) potential rmsd:     2.11
+;;  1     5       6          2     113.67     16.86 ; Harmonic-Cos (Gromos96) potential rmsd:     1.76
+;;  2     3       4          2     115.50     42.51 ; Harmonic-Cos (Gromos96) potential rmsd:     1.85
+;;  2     3       5          2     109.34     22.40 ; Harmonic-Cos (Gromos96) potential rmsd:     1.68
+;;  2     3       6          2     104.30     15.89 ; Harmonic-Cos (Gromos96) potential rmsd:     1.90
+;;  2     4       5          2     116.48     20.61 ; Harmonic-Cos (Gromos96) potential rmsd:     1.61
+;;  2     5       6          2     118.71     21.44 ; Harmonic-Cos (Gromos96) potential rmsd:     1.26
+;;  3     4       5          2     180.00     11.85 ; Harmonic-Cos (Gromos96) potential rmsd:     3.16
+;;  3     4       6          2     118.45     20.67 ; Harmonic-Cos (Gromos96) potential rmsd:     1.38
+;;  3     5       6          2     124.45     32.23 ; Harmonic-Cos (Gromos96) potential rmsd:     1.31
+;;  4     5       6          2     127.33     48.88 ; Harmonic-Cos (Gromos96) potential rmsd:     1.96
+[angles]
+; i     j       k       funct   angle   force_constant
+; ReB
+[dihedrals]
+; i     j       k    l       funct   phase       kd    pn
+;Improper 
+; i     j       k    l       funct   angle       kd    

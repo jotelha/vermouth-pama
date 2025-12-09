@@ -1,0 +1,23 @@
+; Topology by Bartender - www.github.com/Martini-Force-Field-Initiative/Bartender
+; Please cite the Bartender reference: 10.a26434/chemrxiv-2024-62kh1
+;
+; And the reference/s for the GFN methods you use: https://xtb-docs.readthedocs.io/en/latest/xtbrelatedrefs.html#methods
+;
+; Bartender called as:
+; bartender -solvent toluene MMA_with_hydrogens.pdb MMA_bartender.inp
+;
+[bonds]
+; i j  funct    length   force.c.
+;  1 2   1      0.375     48109.88 ; rmsd:     0.89
+[constraints]
+; i j  funct    length  
+  1 2   1      0.375     48109.88 ; rmsd:     0.89
+[angles]
+; i     j       k       funct   angle   force_constant
+[angles]
+; i     j       k       funct   angle   force_constant
+; ReB
+[dihedrals]
+; i     j       k    l       funct   phase       kd    pn
+;Improper 
+; i     j       k    l       funct   angle       kd    
