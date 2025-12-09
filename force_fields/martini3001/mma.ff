@@ -16,5 +16,17 @@
 
 
 [bonds]
-;  i   j     funct   length   force.c.
-   1   2     1       0.37       7000.00
+; i j  funct    length   force.c.
+;  1 2   1      0.375     48109.88 ; rmsd:     0.89
+[constraints]
+; i j  funct    length  
+  1 2   1      0.375     48109.88 ; rmsd:     0.89
+[angles]
+; i     j       k       funct   angle   force_constant
+[angles]
+; i     j       k       funct   angle   force_constant
+; ReB
+[dihedrals]
+; i     j       k    l       funct   phase       kd    pn
+;Improper 
+; i     j       k    l       funct   angle       kd    
